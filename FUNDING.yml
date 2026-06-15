@@ -1,4 +1,3 @@
 # Default Sponsor button for all Wolfe-Jam repositories.
-ko_fi: wolfejam
+github: [Wolfe-Jam]
 custom: ["https://faf.one/sponsors"]
-# github: [Wolfe-Jam]   # uncomment after enabling GitHub Sponsors
